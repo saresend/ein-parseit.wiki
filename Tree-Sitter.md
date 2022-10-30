@@ -1,4 +1,7 @@
-###
+## Links
+[Tree-Sitter Query Syntax](https://tree-sitter.github.io/tree-sitter/using-parsers#query-syntax)
+
+### Example
 ```rust
 // Store some source code in an array of lines.
 let lines = &[
